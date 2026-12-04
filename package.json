@@ -2,8 +2,24 @@
   "name": "stretch-armstrong-app",
   "version": "0.0.0",
   "private": true,
+  "postcss": {
+    "plugins": {
+      "@tailwindcss/postcss": {}
+    }
+  },
   "scripts": {
     "start": "parcel index.html",
     "build": "parcel build index.html"
   },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^6.30.6"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "parcel": "^2.16.4",
+    "postcss": "^8.5.34",
+    "tailwindcss": "^4.3.5"
+  }
 }
