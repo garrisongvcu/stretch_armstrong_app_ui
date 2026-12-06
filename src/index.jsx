@@ -1,6 +1,7 @@
 import React from 'react';
 import { createRoot } from 'react-dom/client';
 import './styles.css';
+import Workout from './pages/Workout';
 import {
   BrowserRouter,
   Routes,
@@ -44,15 +45,7 @@ root.render(
                   </div>
                 } 
                 />
-                <Route path="/workout" element={
-                  <div>
-                  <h2 className="font-bold">Workout</h2>
-                  <div className="mt-4 min-h-64 bg-gray-100 p-4">
-
-                  </div>
-                  </div>
-                  } 
-                  />
+                <Route path="/workout" element={<Workout />} />
                 <Route path="/history" element={
                   <div>
                   <h2 className="font-bold">History</h2>
@@ -68,4 +61,3 @@ root.render(
       </div>
     </BrowserRouter>
   );
-
